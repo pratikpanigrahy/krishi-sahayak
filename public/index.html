@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffb400">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg">
+<title>Krishi Sahayak</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1><span aria-hidden="true">🌾</span> <span data-t="title"></span></h1>
+  <div class="lang" role="group" aria-label="Language">
+    <button type="button" data-l="en">EN</button>
+    <button type="button" data-l="hi">हिं</button>
+    <button type="button" data-l="or">ଓଡ଼ି</button>
+  </div>
+  <button type="button" id="mute" class="ic"></button>
+  <button type="button" id="new" class="ic" data-aria="newchat">🗑</button>
+</header>
+
+<main id="log" aria-live="polite"></main>
+
+<div id="status" role="status" hidden></div>
+<div id="meter" hidden><i></i></div>
+
+<footer>
+  <div id="tools">
+    <button type="button" id="mandiBtn"><b>💰</b> <span data-t="mandi"></span></button>
+    <button type="button" id="alertBtn"><b>🚨</b> <span data-t="alerts"></span></button>
+  </div>
+  <form id="f" autocomplete="off">
+    <input id="q" type="text" enterkeyhint="send" data-ph="ph">
+    <button type="submit" id="send" class="ic go" data-aria="send">➤</button>
+  </form>
+  <div class="acts">
+    <button type="button" id="camBtn" class="act"><b>📷</b><span data-t="photo"></span></button>
+    <button type="button" id="mic" class="act mic"><b>🎤</b><span data-t="speak"></span></button>
+    <button type="button" id="wxBtn" class="act"><b>🌦</b><span data-t="weather"></span></button>
+  </div>
+</footer>
+
+<div id="cam" hidden>
+  <video id="vid" playsinline muted autoplay></video>
+  <p id="camMsg" hidden></p>
+  <div class="camBar">
+    <button type="button" id="camClose" class="act"><b>✖</b><span data-t="close"></span></button>
+    <button type="button" id="shot" class="act mic"><b>📸</b><span data-t="capture"></span></button>
+    <button type="button" id="gal" class="act"><b>🖼</b><span data-t="gallery"></span></button>
+  </div>
+</div>
+<input type="file" id="file" accept="image/*" hidden>
+
+<script src="app.js"></script>
+</body>
+</html>
